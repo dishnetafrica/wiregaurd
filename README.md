@@ -42,7 +42,7 @@ sudo DISHNET_DOMAIN=vpn.dishnetuganda.com DISHNET_ADMIN_ALLOW=203.0.113.5 bash d
 sudo DISHNET_DOMAIN=vpn.dishnetuganda.com DISHNET_ADMIN_ALLOW=203.0.113.5 bash deploy/install.sh --apply
 sudo bash deploy/rollback.sh /var/backups/dishnet/<stamp>   # if anything is wrong
 ```
-* [`docs/cloudpbx/phase1-architecture.md`](docs/cloudpbx/phase1-architecture.md) · [`docs/cloudpbx/decisions.md`](docs/cloudpbx/decisions.md) — **DishNet Cloud PBX** (separate product): Phase 1 proposal, awaiting approval
+* **DishNet Cloud PBX** (separate product) lives in its own repository, [`dishnetafrica/cloudpbx`](https://github.com/dishnetafrica/cloudpbx).
 * [`docs/pilot-test.md`](docs/pilot-test.md) — first two-device test with the official WireGuard client and `tools/activate.*`
 * [`docs/phase3-windows.md`](docs/phase3-windows.md) — Windows client design and progress
 * [`docs/onboarding-plan.md`](docs/onboarding-plan.md) · [`docs/onboarding-release.md`](docs/onboarding-release.md) — guided onboarding: plan, deliverables, pilot procedure, assumptions
